@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Agastya 👋
 
-<!--
-**itz-Agstya04/itz-Agstya04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Machine Learning Enthusiast | Math & Computing Undergrad
 
-Here are some ideas to get you started:
+I enjoy exploring and building in:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* **Machine Learning & Deep Learning**
+* **Computer Vision**
+* **Self-Supervised Learning**
+* **Graph Neural Networks**
+
+### 🔧 Tech Stack
+
+* **Languages:** Python, C++
+* **ML/DL:** PyTorch, Scikit-learn, CNNs, RNNs, Transformers, GNNs
+* **Tools:** Git, Linux, Jupyter, FastAPI
+
+### Interests
+
+* Applying ML to scientific and real-world problems
+* Learning new models, architectures, and optimization techniques
+* Understanding math behind ML
+
+### Contact
+
+*agastyagautam1518@gmail.com*
+
+Always learning.
